@@ -8,7 +8,7 @@
 |4|Internationalization|田中|PR中(PR4)
 |5|Authentication|田中|PR中(PR5)
 |6| Administration||
-|7|About PostgreSQL||
+|7|About PostgreSQL|田中|作成中（v11の訳を流用）
 
 
 
