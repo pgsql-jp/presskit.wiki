@@ -2,10 +2,10 @@
 
 |項番|セクション名|担当者|進捗|
 |:--|:--|:--|:--
-|1|PostgreSQL 12 Released!|田中|PR中
-|2|Overall Performance Improvements|田中|PR中
-|3|Enhancements to SQL Conformance & Functionality|田中|PR中
-|4|Internationalization|田中|対応中
+|1|PostgreSQL 12 Released!|田中|PR中(PR1)
+|2|Overall Performance Improvements|田中|PR中(PR2)
+|3|Enhancements to SQL Conformance & Functionality|田中|PR中(PR3)
+|4|Internationalization|田中|PR中(PR4)
 |5|Authentication||
 |6| Administration||
 |7|About PostgreSQL||
