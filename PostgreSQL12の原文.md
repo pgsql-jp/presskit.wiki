@@ -1,3 +1,17 @@
+
+
+|項番|セクション名|担当者|進捗|
+|:--|:--|:--|:--
+|1|PostgreSQL 12 Released!|田中|PR中
+|2|Overall Performance Improvements|PR中
+|3|Enhancements to SQL Conformance & Functionality|PR中
+|4|Internationalization|田中|対応中
+|5|Authentication||
+|6| Administration||
+|7|About PostgreSQL||
+
+
+
 press12
 
 # PostgreSQL 12 Released!
