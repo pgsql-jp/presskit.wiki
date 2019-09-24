@@ -6,7 +6,7 @@
 |2|Overall Performance Improvements|田中|PR中(PR2)
 |3|Enhancements to SQL Conformance & Functionality|田中|PR中(PR3)
 |4|Internationalization|田中|PR中(PR4)
-|5|Authentication|田中|
+|5|Authentication|田中|PR中(PR5)
 |6| Administration||
 |7|About PostgreSQL||
 
