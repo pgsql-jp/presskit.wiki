@@ -10,10 +10,6 @@
 |6|Administration|田中|PR中(PR6)
 |7|About PostgreSQL|田中|PR中(PR7)
 
-
-
-press12
-
 # PostgreSQL 12 Released!
 
 The PostgreSQL Global Development Group today announced the release of PostgreSQL 12, the latest version of the world's most advanced open source database.
