@@ -7,8 +7,8 @@
 |3|Enhancements to SQL Conformance & Functionality|田中|PR中(PR3)
 |4|Internationalization|田中|PR中(PR4)
 |5|Authentication|田中|PR中(PR5)
-|6|Administration|田中|
-|7|About PostgreSQL|田中|作成中（v11の訳を流用）
+|6|Administration|田中|PR中(PR6)
+|7|About PostgreSQL|田中|PR中(PR7)
 
 
 
